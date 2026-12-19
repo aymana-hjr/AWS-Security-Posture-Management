@@ -4,12 +4,19 @@ services:
     container_name: aws-security-lab
     pull_policy: never
 
-
     ports:
-      - "127.0.0.1:4566:4566"           # LocalStack Gateway
-    
+      - "127.0.0.1:4566:4566"
+
     environment:
       LOCALSTACK_AUTH_TOKEN: ${LOCALSTACK_AUTH_TOKEN}
       SERVICES: iam,s3,ec2,sts
       DEBUG: "1"
       AWS_DEFAULT_REGION: us-east-1
+      PERSISTENCE: "1"
+
+    volumes:
+      - localstack_data:/var/lib/localstack
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  localstack_data:
