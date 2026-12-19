@@ -1,0 +1,10 @@
+﻿check_id,service,resource,title,severity,status,details
+C01,S3,lab-sensitive-data,Public S3 Bucket Policy,CRITICAL,FAIL,
+C02,S3,lab-sensitive-data,S3 Block Public Access,HIGH,FAIL,
+C03,IAM,lab-developer,Excessive IAM Permissions,CRITICAL,FAIL,"[""AdministratorAccess""]"
+C04,EC2,default,Unrestricted SSH Access,HIGH,PASS,[]
+C04,EC2,lab-web-sg,Unrestricted SSH Access,HIGH,FAIL,"[""Port 22 open to 0.0.0.0/0""]"
+C04,EC2,lab-admin-sg,Unrestricted SSH Access,HIGH,PASS,[]
+C05,EC2,default,Unrestricted RDP Access,HIGH,PASS,[]
+C05,EC2,lab-web-sg,Unrestricted RDP Access,HIGH,PASS,[]
+C05,EC2,lab-admin-sg,Unrestricted RDP Access,HIGH,FAIL,"[""Port 3389 open to 0.0.0.0/0""]"

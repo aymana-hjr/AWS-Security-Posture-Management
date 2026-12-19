@@ -1,0 +1,4 @@
+id,name,email,department
+1,Test User,test@example.com,IT
+2,Demo User,demo@example.com,Finance
+3,Fake User,fake@example.com,HR

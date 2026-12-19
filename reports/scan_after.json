@@ -1,0 +1,100 @@
+{
+    "scan_date": "2026-12-17T21:01:44.880212+00:00",
+    "environment": "LocalStack",
+    "summary": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0,
+        "errors": 0,
+        "critical": 0,
+        "high": 0,
+        "score": 100.0
+    },
+    "findings": [
+        {
+            "check_id": "C01",
+            "service": "S3",
+            "resource": "lab-sensitive-data",
+            "title": "Public S3 Bucket Policy",
+            "severity": "CRITICAL",
+            "status": "PASS"
+        },
+        {
+            "check_id": "C02",
+            "service": "S3",
+            "resource": "lab-sensitive-data",
+            "title": "S3 Block Public Access",
+            "severity": "HIGH",
+            "status": "PASS"
+        },
+        {
+            "check_id": "C03",
+            "service": "IAM",
+            "resource": "lab-developer",
+            "title": "Excessive IAM Permissions",
+            "severity": "CRITICAL",
+            "status": "PASS",
+            "details": []
+        },
+        {
+            "check_id": "C04",
+            "service": "EC2",
+            "resource": "default",
+            "resource_id": "sg-a08e267c19d522310",
+            "title": "Unrestricted SSH Access",
+            "severity": "HIGH",
+            "status": "PASS",
+            "details": []
+        },
+        {
+            "check_id": "C04",
+            "service": "EC2",
+            "resource": "lab-web-sg",
+            "resource_id": "sg-d37435ba1c2538988",
+            "title": "Unrestricted SSH Access",
+            "severity": "HIGH",
+            "status": "PASS",
+            "details": []
+        },
+        {
+            "check_id": "C04",
+            "service": "EC2",
+            "resource": "lab-admin-sg",
+            "resource_id": "sg-e3b3eb5a3171ceac9",
+            "title": "Unrestricted SSH Access",
+            "severity": "HIGH",
+            "status": "PASS",
+            "details": []
+        },
+        {
+            "check_id": "C05",
+            "service": "EC2",
+            "resource": "default",
+            "resource_id": "sg-a08e267c19d522310",
+            "title": "Unrestricted RDP Access",
+            "severity": "HIGH",
+            "status": "PASS",
+            "details": []
+        },
+        {
+            "check_id": "C05",
+            "service": "EC2",
+            "resource": "lab-web-sg",
+            "resource_id": "sg-d37435ba1c2538988",
+            "title": "Unrestricted RDP Access",
+            "severity": "HIGH",
+            "status": "PASS",
+            "details": []
+        },
+        {
+            "check_id": "C05",
+            "service": "EC2",
+            "resource": "lab-admin-sg",
+            "resource_id": "sg-e3b3eb5a3171ceac9",
+            "title": "Unrestricted RDP Access",
+            "severity": "HIGH",
+            "status": "PASS",
+            "details": []
+        }
+    ]
+}
